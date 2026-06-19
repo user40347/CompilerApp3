@@ -1,0 +1,14 @@
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/bin/Debug/net10.0/CompilerApp3
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/bin/Debug/net10.0/CompilerApp3.deps.json
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/bin/Debug/net10.0/CompilerApp3.runtimeconfig.json
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/bin/Debug/net10.0/CompilerApp3.dll
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/bin/Debug/net10.0/CompilerApp3.pdb
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.AssemblyInfoInputs.cache
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.AssemblyInfo.cs
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.csproj.CoreCompileInputs.cache
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.dll
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/refint/CompilerApp3.dll
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.pdb
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/CompilerApp3.genruntimeconfig.cache
+/Users/kabal/VSCodeProjects/CompilerApp3/CompilerApp3/obj/Debug/net10.0/ref/CompilerApp3.dll

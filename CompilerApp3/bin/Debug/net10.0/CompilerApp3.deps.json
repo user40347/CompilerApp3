@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CompilerApp3/1.0.0": {
+        "runtime": {
+          "CompilerApp3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CompilerApp3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
